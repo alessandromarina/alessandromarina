@@ -2,73 +2,97 @@
 
 I write software at H&S Engineering in Piacenza and I am studying for an MSc in Computer Science and
 Engineering at Politecnico di Milano. At work that is mostly C# and .NET on the back end with React
-and TypeScript on the front. On my own time I use other languages, and I publish what comes out of
-it when it is worth someone else's time.
+and TypeScript on the front. Outside work I play video games, study and write code, some of it open
+source and some closed.
 
 ## Now
 
-- I am a core developer on Gestanova, an ERP I started from scratch with the project lead.
-- I also work on Hengair, our line of sensors for energy and environmental monitoring, on the SMSway
-  messaging platform, and on the software we deliver to clients such as DHL, Mediaset, Deutsche
-  Bank, Conad and Vitalaire.
-- MSc at Politecnico di Milano, where I also took my BSc in Computer Engineering.
-- The libraries below all started as problems I ran into at work.
+- Develop Gestanova, a modular ERP that is not tied to one industry, on a base I built with the
+  project lead.
+- Develop a DHL service that cleans data extracted by AI and turns it into receipts for customs.
+- Work on TooLoL.gg and on its versions for Deadlock and Dota 2.
+- Attend the MSc at Politecnico di Milano, where I also took my BSc in Computer Engineering.
 
 ## Stack
 
-| Area       | Tools                                                                                             |
-| ---------- | ------------------------------------------------------------------------------------------------- |
-| Languages  | C#, Java, C, C++, TypeScript, JavaScript, Kotlin, Python, PHP, VBScript, MIPS assembly, HTML, CSS |
-| Frameworks | .NET 3.1 to 8.0, .NET MAUI, Xamarin, React, Next.js, Node.js, Tailwind CSS                        |
-| Data       | SQL Server, PostgreSQL, MySQL, MariaDB, Entity Framework Core, Prisma, Amazon RDS                 |
-| Tools      | Git, PowerShell, Batch, Figma, VirtualBox, VMware, WSL, AutoCAD                                   |
+| Area       | Tools                                                                                                                    |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Languages  | C#, Java, C, C++, TypeScript, JavaScript, Kotlin, Python, PHP, VHDL, VBScript, MIPS assembly, HTML, CSS                  |
+| Frameworks | .NET Framework 4.5 to .NET 9, .NET MAUI, Xamarin, React, Next.js, Node.js, Express, Electron, Tailwind CSS               |
+| Data       | SQL Server, PostgreSQL, MySQL, MariaDB, Redis, Entity Framework Core, Prisma, Amazon RDS, machine learning               |
+| Tools      | Git, Docker, GitHub Actions (CI/CD), AWS, Cloudflare, Stripe, PowerShell, Batch, Figma, VirtualBox, VMware, WSL, AutoCAD |
 
 ## Experience
 
-- **Software developer, H&S Engineering** (Mar 2025 to present). H&S builds IoT sensors, messaging
-  platforms and business software for multinationals. On Gestanova I keep the system stable and
-  fast, build the front ends in React and TypeScript with Next.js, and write the back end in C# on
-  .NET. I have also migrated many of our applications between .NET versions: .NET Framework 4.5
-  and 4.8, .NET Core 3.1, .NET 8 and .NET 9, with the target chosen per application. When the lead
-  is away, delivery and architecture are my call.
-- **Software engineering intern, CGM Telemedicine** (Oct 2024 to Dec 2024, a university internship).
-  I moved a C# codebase of more than a hundred classes from database-first to code-first with Entity
-  Framework Core, ported a production app from Xamarin to .NET MAUI, and designed in Figma the UX of
-  a medical-device platform, working with the Air Liquide team.
-- **Web designer and developer, Arcobaleno SRLS** (Jul 2024 to Oct 2024). I designed and built the
-  company website alone, from the sitemap to the front end.
+**Software Engineer, H&S Engineering** (Mar 2025 to present, part-time since Jun 2026)
 
-Before that: IT consulting and systems administration for two businesses, a curricular internship at
-AMADA Italia, and a volunteer internship at Unione Parkinsoniani. At my secondary school I led one
-of the five teams on an automatic number plate recognition system that opened a gate for cleared
-vehicles. My team wrote the Python engine behind the camera and the gate. Full history on
-[LinkedIn][linkedin].
+- Started Gestanova from scratch with the project lead and built the base its modules sit on: C# on
+  .NET, React and TypeScript with Next.js, PostgreSQL and MariaDB.
+- Build its modules: inventory, map in Leaflet, contracts, permissions, data imports and types
+  configurable for each plant.
+- Keep large inventory trees fast by rendering only the visible rows, with [VirtualizedTree][tree].
+- Deliver a new module in two weeks at most, on a shared base and with AI working under rules and
+  guardrails.
+- Integrate Hengair, the H&S line of IoT sensors, into Gestanova, and work on its web app.
+- Maintain the EspoCRM (CRM and invoicing) and osTicket (support tickets) instances connected to
+  Gestanova, both customised in PHP.
+- Migrated more than ten applications between .NET versions, from .NET Framework 4.5 to .NET 9.
+- Work on software that H&S delivers to clients such as DHL, Mediaset, Deutsche Bank, Conad and
+  Vitalaire.
+- Worked with Vologni on an immersive room, a system of projectors that shows a room in 2.5D inside a
+  cube, and handled its hardware purchases.
+- Take delivery and architecture decisions when the project lead is away.
+
+**Software Engineering Intern, CGM Telemedicine** (Oct 2024 to Dec 2024)
+
+- Moved a C# codebase of more than a hundred classes from database-first to code-first with Entity
+  Framework Core.
+- Finished that work, the whole internship plan, in a third of the time and took on two more
+  projects.
+- Rebuilt in .NET MAUI a Xamarin app that tracks gas cylinders and other items, with their shipping
+  and status.
+- Designed in Figma the UX of a medical-device platform, working with the Air Liquide team.
+
+**Web Designer and Developer, Arcobaleno S.r.l.s.** (Jul 2024 to Oct 2024)
+
+- Designed and built the company website alone in Nicepage, with a calendar managed from the admin
+  area.
+- Worked on site as system administrator when needed.
+
+**Project team lead, number plate recognition, ISII G. Marconi** (Sep 2019 to Jun 2021)
+
+- Led the five-person team that wrote the Python engine of an automatic number plate recognition
+  system for gate access, one of five teams on the project.
+
+Before that: IT consulting and systems administration for two businesses, an internship at AMADA Italia
+and volunteering at Unione Parkinsoniani. Full history on [LinkedIn][linkedin].
 
 ## Projects
 
-- **[memory-allocator][alloc]** (C++17). A fixed-size pool and a per-frame arena for games and other
-  soft real-time code, header only, both behind `std::pmr::memory_resource`. Sanitizer builds, a
-  randomised property test and a benchmark against `new`.
-- **[VirtualizedTree][tree]** (React, TypeScript). A tree that renders only the rows you can see.
-  One hook holds the logic and five skins put a style on it: MUI, Tailwind, CSS Modules,
-  styled-components and plain React. Tests, a demo and CI.
-- **[Breadcrumb][crumb]** (React, TypeScript). A breadcrumb that measures itself and gives up as
-  little as the space demands: full labels, then initials, then the tail behind an ellipsis. Five
-  skins again, and a screenshot script that fails if a row would be clipped.
-- **[TooLoL.gg][toolol.gg]** (JavaScript, HTML, CSS). Front end and REST backend, both JavaScript.
-- **LifeLyst** (Kotlin, Prisma). A Kotlin client on a Prisma API. Not published yet.
+- **[memory-allocator][alloc]**. Header-only memory allocators for games, in C++17. A fixed-size pool
+  and a per-frame arena work behind `std::pmr::memory_resource`.
+- **[VirtualizedTree][tree]**. Headless virtualized tree for React, in TypeScript. One hook renders
+  only the visible rows; five skins style it. Used in Gestanova for the inventory tree.
+- **[Breadcrumb][crumb]**. Headless responsive breadcrumb for React, in TypeScript. One hook measures
+  the trail and shortens it one step at a time; five skins style it. Used in Gestanova.
+- **[TooLoL.gg][toolol.gg]**. Browser tools for League of Legends teams and players, in JavaScript.
+  Tier lists, match preparation, a draft simulator and a map board are online, on a Node.js and
+  PostgreSQL back end. Closed source.
 
 ## University work
 
-My university work sits on a second profile, [alessandromarinapolimi][academic]: Java, C and VHDL,
-from a multiplayer board game with a protocol we documented ourselves to a simulator written against
-hard time and memory limits. Two of those projects were graded 30/30 cum laude.
+My university projects are on [alessandromarinapolimi][academic], in Java, C and VHDL.
+
+- **[Codex Naturalis][codex]**. Multiplayer board game, in Java. Two clients, TUI and GUI, share one
+  model over a client-server protocol. Team of four, graded 30/30 cum laude.
+- **[Bakery inventory simulator][bakery]**. Discrete-time simulator of an industrial bakery's
+  inventory, in C. It runs within strict limits of 1.500 s and 14.0 MiB. Graded 30/30 cum laude.
 
 ## Spoken languages
 
-Italian is my first language. I work in English: Cambridge First Certificate B2 at 179/190, after a
-CLIL secondary track. I took a Japanese course at Politecnico di Milano, up to roughly A2, and I
-know elementary Russian.
+Italian is my first language. My English is at full professional level: Cambridge First Certificate
+B2 at 179/190, where C1 starts at 180, after a CLIL secondary track. I took a Japanese course at
+Politecnico di Milano, up to roughly A2, and I know elementary Russian.
 
 ## Contact
 
@@ -76,8 +100,10 @@ know elementary Russian.
 - LinkedIn: [alessandro-marina][linkedin]
 
 [academic]: https://github.com/alessandromarinapolimi
-[linkedin]: https://www.linkedin.com/in/alessandro-marina-152691211
+[linkedin]: https://www.linkedin.com/in/alessandro-marina
 [alloc]: https://github.com/alessandromarina/memory-allocator
 [tree]: https://github.com/alessandromarina/VirtualizedTree
 [crumb]: https://github.com/alessandromarina/Breadcrumb
 [toolol.gg]: https://toolol.gg/
+[codex]: https://github.com/TeamIngSwPolimi/IS24_LB02
+[bakery]: https://github.com/alessandromarinapolimi/PFAPI24_Marina_10797189
